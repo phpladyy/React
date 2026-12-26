@@ -10,7 +10,7 @@
         "lat": 38.727881642324164,
         "lng": -9.140900099907554
       },
-      "id": 73930385
+      "id": "73930385"
     },
     {
       "cityName": "Madrid",
@@ -22,7 +22,7 @@
         "lat": 40.46635901755316,
         "lng": -3.7133789062500004
       },
-      "id": 17806751
+      "id": "17806751"
     },
     {
       "cityName": "Berlin",
@@ -34,7 +34,7 @@
         "lat": 52.53586782505711,
         "lng": 13.376933665713324
       },
-      "id": 98443197
+      "id": "98443197"
     },
     {
       "cityName": "Sulechów",
@@ -46,7 +46,164 @@
         "lat": 52.08389683975575,
         "lng": 15.623846764679918
       },
-      "id": 48443197
+      "id": "48443197"
+    },
+    {
+      "cityName": "Abejuela",
+      "country": "Spain",
+      "emoji": "🇪🇸",
+      "date": "2026-12-26T17:29:18.729Z",
+      "notes": "",
+      "position": {
+        "lat": "39.905522539728544",
+        "lng": "-0.8953857421875001"
+      },
+      "id": "NFHHmuw_op4"
+    },
+    {
+      "cityName": "Villalpardo",
+      "country": "Spain",
+      "emoji": "🇪🇸",
+      "date": "2026-12-26T17:30:43.554Z",
+      "notes": "",
+      "position": {
+        "lat": "39.47436547486121",
+        "lng": "-1.6149902343750002"
+      },
+      "id": "6o_hfH2kzUI"
+    },
+    {
+      "cityName": "Malaga",
+      "country": "Spain",
+      "emoji": "🇪🇸",
+      "date": "2026-12-26T17:34:53.541Z",
+      "notes": "",
+      "position": {
+        "lat": "36.8092847020594",
+        "lng": "-4.306640625000001"
+      },
+      "id": "3NwuHNVd-gM"
+    },
+    {
+      "cityName": "Zielona Gora",
+      "country": "Poland",
+      "emoji": "🇵🇱",
+      "date": "2026-12-07T17:35:05.000Z",
+      "notes": "",
+      "position": {
+        "lat": "51.934952031111564",
+        "lng": "15.489349365234377"
+      },
+      "id": "h6-0QMi4VxQ"
+    },
+    {
+      "cityName": "Bobrowice",
+      "country": "Poland",
+      "emoji": "🇵🇱",
+      "date": "2026-12-26T17:55:03.346Z",
+      "notes": "",
+      "position": {
+        "lat": "51.95272942685293",
+        "lng": "15.097961425781252"
+      },
+      "id": "vx9Lmisrx4Q"
+    },
+    {
+      "cityName": "Bobrowice",
+      "country": "Poland",
+      "emoji": "🇵🇱",
+      "date": "2026-12-26T17:55:03.346Z",
+      "notes": "",
+      "position": {
+        "lat": "51.95272942685293",
+        "lng": "15.097961425781252"
+      },
+      "id": "JIBlfdENbUE"
+    },
+    {
+      "cityName": "Neißemunde",
+      "country": "Germany",
+      "emoji": "🇩🇪",
+      "date": "2026-12-26T17:57:13.124Z",
+      "notes": "",
+      "position": {
+        "lat": "52.05333495862984",
+        "lng": "14.728546142578127"
+      },
+      "id": "tI4gVBy0wiU"
+    },
+    {
+      "cityName": "Friedland",
+      "country": "Germany",
+      "emoji": "🇩🇪",
+      "date": "2026-12-26T17:57:40.004Z",
+      "notes": "",
+      "position": {
+        "lat": "52.11578238794444",
+        "lng": "14.217681884765627"
+      },
+      "id": "0yuOhZLDS8Q"
+    },
+    {
+      "cityName": "Friedland",
+      "country": "Germany",
+      "emoji": "🇩🇪",
+      "date": "2026-12-26T17:57:40.004Z",
+      "notes": "",
+      "position": {
+        "lat": "52.11578238794444",
+        "lng": "14.217681884765627"
+      },
+      "id": "3HHa6l_jIp4"
+    },
+    {
+      "cityName": "Seegebiet Mansfelder Land",
+      "country": "Germany",
+      "emoji": "🇩🇪",
+      "date": "2026-12-26T17:57:55.473Z",
+      "notes": "",
+      "position": {
+        "lat": "51.47796179607124",
+        "lng": "11.661987304687502"
+      },
+      "id": "ZSxeOzNfwR4"
+    },
+    {
+      "cityName": "Trebom",
+      "country": "Czechia",
+      "emoji": "🇨🇿",
+      "date": "2026-12-26T17:57:55.473Z",
+      "notes": "",
+      "position": {
+        "lat": "50.05008477838258",
+        "lng": "18.017578125000004"
+      },
+      "id": "WV1dsB4A5go"
+    },
+    {
+      "cityName": "Bad Heilbrunn",
+      "country": "Germany",
+      "emoji": "🇩🇪",
+      "date": "2026-12-26T18:02:25.602Z",
+      "notes": "ok",
+      "position": {
+        "lat": "47.76886840424207",
+        "lng": "11.447753906250002"
+      },
+      "id": "Dz5Vi02skAo"
+    },
+    {
+      "cityName": "Iultinskiy Rayon",
+      "country": "Russian Federation",
+      "emoji": "🇷🇺",
+      "date": "2026-12-26T18:18:47.334Z",
+      "notes": "",
+      "position": {
+        "lat": "66.44310650816469",
+        "lng": "-178.41796875000003"
+      },
+      "id": "e9ngwEp13Yk"
     }
-  ]
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
 }

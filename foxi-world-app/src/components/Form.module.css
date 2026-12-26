@@ -20,11 +20,12 @@
   justify-content: space-between;
 }
 
-.flag {
+.countryMoji {
   position: absolute;
   right: 1rem;
   top: 2.7rem;
   font-size: 2.8rem;
+  color: rgb(202, 6, 33);
 }
 
 .form.loading {

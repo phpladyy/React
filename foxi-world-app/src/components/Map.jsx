@@ -1,4 +1,4 @@
-import { useNavigate, useSearchParams } from "react-router-dom";
+import { useNavigate } from "react-router-dom";
 import styles from "./Map.module.css";
 import {
   MapContainer,
@@ -11,15 +11,19 @@ import {
 
 import { useEffect, useState } from "react";
 import { useCities } from "../context/CitiesContext";
+import { useGeolocation } from "../hooks/useGeolocation";
+import Button from "./Button";
+import { useUrlPosition } from "../hooks/useUrlPosition";
 
 function Map() {
   const { cities } = useCities();
-
   const [mapPosition, setMapPosition] = useState([40, 0]);
-
-  const [searchParams] = useSearchParams();
-  const mapLat = searchParams.get("lat");
-  const mapLng = searchParams.get("lng");
+  const {
+    isLoading: isLoadingPos,
+    position: geoLocPosition,
+    getPosition,
+  } = useGeolocation();
+  const [mapLat, mapLng] = useUrlPosition();
 
   useEffect(
     function () {
@@ -28,17 +32,34 @@ function Map() {
     [mapLat, mapLng],
   );
 
+  useEffect(
+    function () {
+      if (geoLocPosition)
+        setMapPosition([geoLocPosition.lat, geoLocPosition.lng]);
+    },
+    [geoLocPosition],
+  );
+
   return (
     <div className={styles.mapContainer}>
+      <Button type="position" onClick={getPosition}>
+        {isLoadingPos ? "Loading..." : "use your position"}
+      </Button>
       <MapContainer
+        maxBounds={[
+          [-90, -180],
+          [90, 200],
+        ]}
+        maxBoundsViscosity={0.8}
         className={styles.map}
         center={mapPosition}
-        zoom={10}
+        zoom={8}
+        minZoom={3}
         scrollWheelZoom={true}
       >
         <TileLayer
           attribution='&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'
-          url="https://{s}.basemaps.cartocdn.com/rastertiles/voyager/{z}/{x}/{y}.png"
+          url="https://tile.openstreetmap.org/{z}/{x}/{y}.png"
         />
         {cities.map((city) => (
           <Marker
@@ -61,6 +82,7 @@ function Map() {
 //For automatic map movement when city is selected
 function ChangeCenter({ position }) {
   useMap().setView(position);
+
   return null;
 }
 
@@ -69,7 +91,6 @@ function DetectClick() {
 
   useMapEvents({
     click: (e) => {
-      console.log(e)
       navigate(`form?lat=${e.latlng.lat}&lng=${e.latlng.lng}`);
     },
   });
