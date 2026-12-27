@@ -49,42 +49,6 @@
       "id": "48443197"
     },
     {
-      "cityName": "Abejuela",
-      "country": "Spain",
-      "emoji": "🇪🇸",
-      "date": "2026-12-26T17:29:18.729Z",
-      "notes": "",
-      "position": {
-        "lat": "39.905522539728544",
-        "lng": "-0.8953857421875001"
-      },
-      "id": "NFHHmuw_op4"
-    },
-    {
-      "cityName": "Villalpardo",
-      "country": "Spain",
-      "emoji": "🇪🇸",
-      "date": "2026-12-26T17:30:43.554Z",
-      "notes": "",
-      "position": {
-        "lat": "39.47436547486121",
-        "lng": "-1.6149902343750002"
-      },
-      "id": "6o_hfH2kzUI"
-    },
-    {
-      "cityName": "Malaga",
-      "country": "Spain",
-      "emoji": "🇪🇸",
-      "date": "2026-12-26T17:34:53.541Z",
-      "notes": "",
-      "position": {
-        "lat": "36.8092847020594",
-        "lng": "-4.306640625000001"
-      },
-      "id": "3NwuHNVd-gM"
-    },
-    {
       "cityName": "Zielona Gora",
       "country": "Poland",
       "emoji": "🇵🇱",
@@ -97,112 +61,28 @@
       "id": "h6-0QMi4VxQ"
     },
     {
-      "cityName": "Bobrowice",
-      "country": "Poland",
-      "emoji": "🇵🇱",
-      "date": "2026-12-26T17:55:03.346Z",
+      "cityName": "Albacete",
+      "country": "Spain",
+      "emoji": "🇪🇸",
+      "date": "2026-12-27T12:51:13.469Z",
       "notes": "",
       "position": {
-        "lat": "51.95272942685293",
-        "lng": "15.097961425781252"
+        "lat": "38.96795115401593",
+        "lng": "-1.9116210937500002"
       },
-      "id": "vx9Lmisrx4Q"
+      "id": "v72x3zc3euE"
     },
     {
-      "cityName": "Bobrowice",
-      "country": "Poland",
-      "emoji": "🇵🇱",
-      "date": "2026-12-26T17:55:03.346Z",
+      "cityName": "Almansa",
+      "country": "Spain",
+      "emoji": "🇪🇸",
+      "date": "2026-12-27T12:52:59.419Z",
       "notes": "",
       "position": {
-        "lat": "51.95272942685293",
-        "lng": "15.097961425781252"
+        "lat": "37.94419750075404",
+        "lng": "-1.1315917968750002"
       },
-      "id": "JIBlfdENbUE"
-    },
-    {
-      "cityName": "Neißemunde",
-      "country": "Germany",
-      "emoji": "🇩🇪",
-      "date": "2026-12-26T17:57:13.124Z",
-      "notes": "",
-      "position": {
-        "lat": "52.05333495862984",
-        "lng": "14.728546142578127"
-      },
-      "id": "tI4gVBy0wiU"
-    },
-    {
-      "cityName": "Friedland",
-      "country": "Germany",
-      "emoji": "🇩🇪",
-      "date": "2026-12-26T17:57:40.004Z",
-      "notes": "",
-      "position": {
-        "lat": "52.11578238794444",
-        "lng": "14.217681884765627"
-      },
-      "id": "0yuOhZLDS8Q"
-    },
-    {
-      "cityName": "Friedland",
-      "country": "Germany",
-      "emoji": "🇩🇪",
-      "date": "2026-12-26T17:57:40.004Z",
-      "notes": "",
-      "position": {
-        "lat": "52.11578238794444",
-        "lng": "14.217681884765627"
-      },
-      "id": "3HHa6l_jIp4"
-    },
-    {
-      "cityName": "Seegebiet Mansfelder Land",
-      "country": "Germany",
-      "emoji": "🇩🇪",
-      "date": "2026-12-26T17:57:55.473Z",
-      "notes": "",
-      "position": {
-        "lat": "51.47796179607124",
-        "lng": "11.661987304687502"
-      },
-      "id": "ZSxeOzNfwR4"
-    },
-    {
-      "cityName": "Trebom",
-      "country": "Czechia",
-      "emoji": "🇨🇿",
-      "date": "2026-12-26T17:57:55.473Z",
-      "notes": "",
-      "position": {
-        "lat": "50.05008477838258",
-        "lng": "18.017578125000004"
-      },
-      "id": "WV1dsB4A5go"
-    },
-    {
-      "cityName": "Bad Heilbrunn",
-      "country": "Germany",
-      "emoji": "🇩🇪",
-      "date": "2026-12-26T18:02:25.602Z",
-      "notes": "ok",
-      "position": {
-        "lat": "47.76886840424207",
-        "lng": "11.447753906250002"
-      },
-      "id": "Dz5Vi02skAo"
-    },
-    {
-      "cityName": "Iultinskiy Rayon",
-      "country": "Russian Federation",
-      "emoji": "🇷🇺",
-      "date": "2026-12-26T18:18:47.334Z",
-      "notes": "",
-      "position": {
-        "lat": "66.44310650816469",
-        "lng": "-178.41796875000003"
-      },
-      "id": "e9ngwEp13Yk"
+      "id": "RfGXI1blVBo"
     }
   ],
   "$schema": "./node_modules/json-server/schema.json"
