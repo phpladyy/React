@@ -1,4 +1,7 @@
-function ProgressBar({ numQuestions, index, points, maxPoints, answer }) {
+import { useQuiz } from "../contexts/QuizContext";
+
+function ProgressBar() {
+  const { index, points, answer, numQuestions,maxPoints } = useQuiz();
   return (
     <header className="progress">
       <progress

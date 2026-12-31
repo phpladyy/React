@@ -1,4 +1,7 @@
-function FinishScreen({ points, maxPoints, highscore, dispatch }) {
+import { useQuiz } from "../contexts/QuizContext";
+
+function FinishScreen() {
+  const { maxPoints, points, highscore, dispatch } = useQuiz();
   const percentage = (points / maxPoints) * 100;
   return (
     <>

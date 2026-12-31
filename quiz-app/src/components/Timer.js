@@ -1,6 +1,8 @@
 import { useEffect } from "react";
+import { useQuiz } from "../contexts/QuizContext";
 
-function Timer({ timer, dispatch }) {
+function Timer() {
+  const { timer, dispatch } = useQuiz();
   const mins = Math.floor(timer / 60);
   const seconds = timer % 60;
   useEffect(
