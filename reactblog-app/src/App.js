@@ -1,4 +1,4 @@
-import { useContext, useEffect, useState } from "react";
+import { memo, useEffect, useState } from "react";
 import { faker } from "@faker-js/faker";
 import { PostProvider, usePosts } from "./PostContext";
 
@@ -11,8 +11,7 @@ function createRandomPost() {
 
 function App() {
   const [isFakeDark, setIsFakeDark] = useState(false);
-
-  //toggle for the `fake-dark-mode` class on the HTML element
+  // Whenever `isFakeDark` changes, we toggle the `fake-dark-mode` class on the HTML element
   useEffect(
     function () {
       document.documentElement.classList.toggle("fake-dark-mode");
@@ -21,7 +20,6 @@ function App() {
   );
 
   return (
-   
     <section>
       <button
         onClick={() => setIsFakeDark((isFakeDark) => !isFakeDark)}
@@ -29,7 +27,6 @@ function App() {
       >
         {isFakeDark ? "☀️" : "🌙"}
       </button>
-
       <PostProvider>
         <Header />
         <Main />
@@ -41,11 +38,12 @@ function App() {
 }
 
 function Header() {
-  //3 consuming context value
   const { onClearPosts } = usePosts();
   return (
     <header>
-      <h1>The Atomic Blog</h1>
+      <h1>
+        <span>⚛️</span>The Atomic Blog
+      </h1>
       <div>
         <Results />
         <SearchPosts />
@@ -68,22 +66,23 @@ function SearchPosts() {
 
 function Results() {
   const { posts } = usePosts();
-  return <p>🚀 {posts.length} posts found</p>;
+  return <p>🚀 {posts.length} atomic posts found</p>;
 }
 
-function Main() {
+const Main = memo(function Main() {
   return (
     <main>
       <FormAddPost />
       <Posts />
     </main>
   );
-}
+});
 
 function Posts() {
+  const { posts } = usePosts();
   return (
     <section>
-      <List />
+      <List posts={posts} />
     </section>
   );
 }
@@ -134,11 +133,10 @@ function List() {
 
 function Archive() {
   const { onAddPost } = usePosts();
-
-  //we use this trick as an optimization technique
-  //if used a regular variable these posts would be recreated on every render
+  //  using state to store these posts as an optimization technique,
+  //  because if we just used a regular variable these posts would be re-created on every render.
   const [posts] = useState(() =>
-    Array.from({ length: 7000 }, () => createRandomPost()),
+    Array.from({ length: 10000 }, () => createRandomPost()),
   );
 
   const [showArchive, setShowArchive] = useState(false);
@@ -167,7 +165,7 @@ function Archive() {
 }
 
 function Footer() {
-  return <footer>&copy; by The Atomic Blog</footer>;
+  return <footer>&copy; by The Atomic Blog ✌️</footer>;
 }
 
 export default App;
